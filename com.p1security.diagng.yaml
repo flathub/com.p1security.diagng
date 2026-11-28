@@ -119,8 +119,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/P1sec/DiagNG
-        tag: 0.1.7
-        commit: 520e4b592b171013d1f564b58393b685756c3a6c
+        tag: 0.1.8
+        commit: fb640bcee1541b33f43d01874146e2719f735d7e
         x-checker-data:
           type: git
           tag-pattern: ^([\d.]+)$
