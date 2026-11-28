@@ -89,8 +89,8 @@ modules:
     sources:
       - type: archive
         url: 
-          https://github.com/P1sec/DiagNG/releases/download/0.1.7/diagmond_tarball_0.1.7_for_flathub_build.tar.gz
-        sha256: 38835212fb4b6362f52e42df7b49f4d236f834df81d908275ebb1ddc26ff9b1d
+          https://github.com/P1sec/DiagNG/releases/download/0.1.8/diagmond_tarball_0.1.8_for_flathub_build.tar.gz
+        sha256: 3c0551878efcdb3039a8f63245018fa40b37c11a838f83969145f68c3fe4ad37
         x-checker-data:
           type: json
           url: https://api.github.com/repos/P1sec/DiagNG/releases/latest
